@@ -1,6 +1,6 @@
 ---
 baseURL: https://freedjazz.org
-languageCode: en-us
+locale: en-US
 title: Freed Jazz
 
 taxonomies:
