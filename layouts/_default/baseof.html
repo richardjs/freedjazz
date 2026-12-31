@@ -15,58 +15,58 @@
     <link rel="stylesheet" href="/css/freedjazz.css" />
   </head>
   <body>
-    {{ if hugo.IsProduction }}
-        <div style="width: 100%; background: red; text-align: center; font-size: large;">
-            <p>Warning: Site is under development. Ensure public domain claims apply to your jurisdiction!</p> 
-        </div>
-    {{ end }}
     <div class="container">
-      <nav class="navbar navbar-expand bg-body-tertiary">
+      <nav class="navbar navbar-expand-md bg-body-tertiary">
         <div class="container-fluid">
           <a class="navbar-brand" href="{{ .Site.BaseURL }}">Freed Jazz</a>
-          <ul class="navbar-nav me-auto">
-            <li class="nav-item">
-              <a class="nav-link {{if eq .Path "/"}}active{{ end}}" href="{{ .Site.BaseURL }}">Tunes</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link {{if eq .Path "/book"}}active{{end}}" href="{{ .Site.BaseURL }}book/">Book</a>
-            </li>
-            <li class="nav-item">
-                <span class="nav-link">|</span>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link {{if eq .Path "/about"}}active{{end}}" href="{{ .Site.BaseURL }}about/">About</a>
-            </li>
-            <li class="nav-item dropdown">
-                <a
-                  class="nav-link dropdown-toggle {{if strings.HasPrefix .Path "/work"}}active{{end}}"
-                  href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                    Work
-                </a>
-                <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="{{ .Site.BaseURL }}work/how-to-help/">How to Help</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="{{ .Site.BaseURL }}work/adding-a-tune/">Adding a Tune</a></li>
-                    <li><a class="dropdown-item" href="{{ .Site.BaseURL }}work/manual-of-style/">Manual of Style</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="{{ .Site.BaseURL }}work/tunes-in-progress/">Tunes in Progress</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="https://github.com/richardjs/freed-jazz">GitHub Repo</a></li>
-                </ul>
-            </li>
-            <li class="nav-item">
-                <span class="nav-link">|</span>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link {{if strings.HasPrefix .Path "/blog"}}active{{end}}" href="{{ .Site.BaseURL }}blog/">Blog</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link {{if eq .Path "/newsletter"}}active{{end}}" href="{{ .Site.BaseURL }}newsletter/">Newsletter</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link {{if eq .Path "/contact"}}active{{end}}" href="{{ .Site.BaseURL }}contact/">Contact</a>
-            </li>
-          </ul>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggle" aria-controls="navbarToggle" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarToggle">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item">
+                <a class="nav-link {{if eq .Path "/"}}active{{ end}}" href="{{ .Site.BaseURL }}">Tunes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link {{if eq .Path "/book"}}active{{end}}" href="{{ .Site.BaseURL }}book/">Book</a>
+              </li>
+              <li class="nav-item d-none d-md-inline">
+                  <span class="nav-link">|</span>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link {{if eq .Path "/about"}}active{{end}}" href="{{ .Site.BaseURL }}about/">About</a>
+              </li>
+              <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle {{if strings.HasPrefix .Path "/work"}}active{{end}}"
+                    href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Work
+                  </a>
+                  <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="{{ .Site.BaseURL }}work/how-to-help/">How to Help</a></li>
+                      <li><hr class="dropdown-divider"></li>
+                      <li><a class="dropdown-item" href="{{ .Site.BaseURL }}work/adding-a-tune/">Adding a Tune</a></li>
+                      <li><a class="dropdown-item" href="{{ .Site.BaseURL }}work/manual-of-style/">Manual of Style</a></li>
+                      <li><hr class="dropdown-divider"></li>
+                      <li><a class="dropdown-item" href="{{ .Site.BaseURL }}work/tunes-in-progress/">Tunes in Progress</a></li>
+                      <li><hr class="dropdown-divider"></li>
+                      <li><a class="dropdown-item" href="https://github.com/richardjs/freed-jazz">GitHub Repo</a></li>
+                  </ul>
+              </li>
+              <li class="nav-item d-none d-md-inline">
+                  <span class="nav-link">|</span>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link {{if strings.HasPrefix .Path "/blog"}}active{{end}}" href="{{ .Site.BaseURL }}blog/">Blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link {{if eq .Path "/newsletter"}}active{{end}}" href="{{ .Site.BaseURL }}newsletter/">Newsletter</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link {{if eq .Path "/contact"}}active{{end}}" href="{{ .Site.BaseURL }}contact/">Contact</a>
+              </li>
+            </ul>
+          </div>
         </div>
       </nav>
       <div class="main">
