@@ -3,6 +3,13 @@ baseURL: https://freedjazz.org
 locale: en-US
 title: Freed Jazz
 
+summaryLength: 30
+
 taxonomies:
   composer: composers
   lyricist: lyricists
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true

@@ -1,0 +1,16 @@
+{{ define "main" }}
+
+<div class="default-single-content">
+
+<h1>Freed Jazz Blog <a style="font-size: 12pt;" href="index.xml">RSS</a></p></h1>
+
+{{ range where .Site.RegularPages "Section" "blog" }}
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p><i>{{ .Date.Format "January 2, 2006" }} - {{ .Params.author }}</i></p>
+    {{ .Summary }}
+    <p><a href="{{ .RelPermalink }}">Read full post</a></p>
+{{ end }}
+
+</div>
+
+{{ end }}

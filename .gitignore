@@ -1,10 +1,16 @@
+.hugo_build.lock
+
+book/cover.pdf
+
+content/*.pdf
 content/tunes/*/*.pdf
 content/tunes/*/*.mscz
 content/tunes/*/*.svg
 content/tunes/*/*.png
 
+public/
+
 scores/*/audiosettings.json
-scores/*/META-INF
 scores/*/Thumbnails
 scores/*/*_tmp.mscx
 scores/*/viewsettings.json

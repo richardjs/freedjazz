@@ -1,3 +1,9 @@
+.default-single-content {
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: 5px;
+}
+
 .site-title {
   text-align: center;
 }

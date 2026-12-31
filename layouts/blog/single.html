@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div class="default-single-content">
+
+    <p><a href="/blog">Posts</a></p>
+
+    <h1>{{ .Title }}</h1>
+    <p><i>{{ .Date.Format "January 2, 2006" }} - {{ .Params.author }}</i></p>
+    {{ .Content }}
+
+{{ end }}

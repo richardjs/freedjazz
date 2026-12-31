@@ -37,9 +37,9 @@
     <br />
     <a style="float: right" href="javascript:hideCopyightWarning()">Hide this warning</a></p>
 
-    <h4 style="font-weight: bold;"><a href="{{ .File.ContentBaseName }}.pdf">Lead sheet</a></h4>
-    <h5><a href="{{ .File.ContentBaseName }}_bass.pdf">Bass clef lead sheet</a></h4>
-    <h5 class="col"><a href="{{ .File.ContentBaseName }}.mscz">MuseScore Studio file</a></h4>
+    <h5 style="font-weight: bold;"><a href="{{ .File.ContentBaseName }}.pdf">Lead sheet</a> | 
+    <a href="{{ .File.ContentBaseName }}_bass.pdf">Bass clef</a> |
+    <a href="{{ .File.ContentBaseName }}.mscz">MuseScore Studio</a>
 
     {{/*
     <table class="table" style="caption-side: top;">
@@ -64,6 +64,16 @@
       </tr>
     </table>
     */}}
+
+    {{ if .Params.editorial_notes }}
+    <h3>Editorial Notes</h3>
+      <ul>
+      {{ range .Params.editorial_notes }}
+        <li>{{ . }}</li>
+      {{ end }}
+      </ul>
+    
+    {{ end }}
 
     <h3>Resources</h2>
     <h5>

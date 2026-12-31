@@ -1,31 +1,33 @@
-<museScore version="4.40">
-  <programVersion>4.4.4</programVersion>
-  <programRevision />
-  <LastEID>8911</LastEID>
+<?xml version="1.0" encoding="UTF-8"?>
+<museScore version="4.70">
+  <programVersion>4.7.8</programVersion>
+  <programRevision>f40e076</programRevision>
   <Score>
+    <eid>LfDSUGW09fO_O0WDknnlvVF</eid>
     <Division>480</Division>
     <showInvisible>1</showInvisible>
     <showUnprintable>1</showUnprintable>
     <showFrames>1</showFrames>
     <showMargins>0</showMargins>
     <open>1</open>
-    <metaTag name="arranger" />
-    <metaTag name="audioComUrl" />
+    <metaTag name="arranger"></metaTag>
+    <metaTag name="audioComUrl"></metaTag>
     <metaTag name="composer">Vincent Youmans</metaTag>
     <metaTag name="copyright">U.S. public domain - freedjazz.org</metaTag>
     <metaTag name="creationDate">2025-06-07</metaTag>
     <metaTag name="lyricist">William Rose &amp; Edward Eliscu</metaTag>
-    <metaTag name="movementNumber" />
-    <metaTag name="movementTitle" />
+    <metaTag name="movementNumber"></metaTag>
+    <metaTag name="movementTitle"></metaTag>
     <metaTag name="platform">Linux</metaTag>
-    <metaTag name="source" />
-    <metaTag name="sourceRevisionId" />
-    <metaTag name="subtitle" />
-    <metaTag name="translator" />
-    <metaTag name="workNumber" />
+    <metaTag name="source"></metaTag>
+    <metaTag name="sourceRevisionId"></metaTag>
+    <metaTag name="subtitle"></metaTag>
+    <metaTag name="translator"></metaTag>
+    <metaTag name="workNumber"></metaTag>
     <metaTag name="workTitle">More Than You Know</metaTag>
     <Part id="1">
-      <Staff id="1">
+      <Staff>
+        <eid>/vvOItEcd9I_a/I/f0g6kN</eid>
         <StaffType group="pitched">
           <name>stdNormal</name>
           </StaffType>
@@ -81,11 +83,11 @@
           <gateTime>100</gateTime>
           </Articulation>
         <Channel>
-          <program value="0" />
+          <program value="0"/>
           <synti>Fluid</synti>
           </Channel>
         <Channel name="harmony">
-          <program value="0" />
+          <program value="0"/>
           <synti>Fluid</synti>
           </Channel>
         </Instrument>
@@ -93,40 +95,39 @@
     <Staff id="1">
       <VBox>
         <height>10</height>
-        <eid>1073741824122</eid>
+        <paddingToNotationAbove>0</paddingToNotationAbove>
+        <paddingToNotationBelow>0</paddingToNotationBelow>
+        <eid>IvZW10q3VJ_SPDlRFffZRL</eid>
         <Text>
-          <eid>1644972474373</eid>
+          <eid>s51Ex3c/uwO_WfCIIH5YLBF</eid>
           <style>title</style>
           <text>More Than You Know</text>
           </Text>
         <Text>
-          <eid>1653562408965</eid>
+          <eid>Afl9dtRz5wH_Wx/dLKlIWeN</eid>
           <style>composer</style>
           <text>Vincent Youmans</text>
           </Text>
         <Text>
-          <eid>1657857376261</eid>
+          <eid>PE3k+LzHcZK_vDbUjfK8oKM</eid>
           <style>poet</style>
           <text>William Rose &amp; Edward Eliscu</text>
           </Text>
         </VBox>
       <Measure len="2/4">
+        <eid>qv3FyQp9i6F_k++IjqouA3J</eid>
         <voice>
           <KeySig>
-            <eid>2035814498327</eid>
+            <eid>YSDPG237N5L_/Expo8H26rB</eid>
             <concertKey>0</concertKey>
             </KeySig>
           <TimeSig>
-            <eid>2027224563737</eid>
+            <eid>7eEOs0z1NTJ_EeDrwh8uqFK</eid>
             <sigN>4</sigN>
             <sigD>4</sigD>
             </TimeSig>
-          <RehearsalMark>
-            <eid>37692632989751</eid>
-            <text>A1</text>
-            </RehearsalMark>
           <Tuplet>
-            <eid>2319282339886</eid>
+            <eid>JbnEKwdXvYB_CHYbHGGXLQ</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -136,78 +137,83 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>2396591751283</eid>
+            <eid>Mb2646Prbo_JbxnvMKAgQN</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6270652252200</eid>
+              <eid>UxLPdjimfKC_bCauXZspnhD</eid>
               <text>More</text>
               </Lyrics>
             <Note>
-              <eid>2392296783892</eid>
+              <eid>PeElLU0PF3J_A58Fp/YE+MJ</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>2430951489651</eid>
+            <eid>1wMluEWloHL_GnN5nXNTDQM</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6330781794344</eid>
+              <eid>ponLsnOiO9K_544q5YxbrRL</eid>
               <text>than</text>
               </Lyrics>
             <Note>
-              <eid>2426656522260</eid>
+              <eid>xFtyxNnosZC_ZGThVORaZCO</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31473520345104</eid>
+                <eid>PqX6EjZB03F_Tt+hdhkumpL</eid>
                 </Accidental>
               <pitch>68</pitch>
               <tpc>22</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>2710124363891</eid>
+            <eid>NAMNV85sr+J_wZZ4eukD3NK</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6382321401896</eid>
+              <eid>4bs+cdlMqjG_brLto9AXIcF</eid>
               <text>you</text>
               </Lyrics>
             <Note>
-              <eid>2705829396500</eid>
+              <eid>vH5yPr0nVsG_xpbDtny64KI</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>Cbn1jcD8CBM_lpzvP5rYN/P</eid>
         <voice>
           <Harmony>
-            <root>14</root>
-            <name>6</name>
-            <eid>31722628448314</eid>
+            <harmonyInfo>
+              <name>6</name>
+              <root>14</root>
+              </harmonyInfo>
+            <eid>GXnRWoQ8s8B_3JBXd+4aQdC</eid>
             </Harmony>
           <Chord>
-            <eid>2894807957619</eid>
+            <eid>YCNT3q/vQdJ_fKDgkUD/5qG</eid>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>6425271074856</eid>
+              <eid>P/goyr7ZiAD_IkSJDyu8RqN</eid>
               <text>know,</text>
               </Lyrics>
             <Note>
-              <eid>2890512990228</eid>
+              <eid>1PYZIR7KUOC_kmBJ/g2ysL</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>15</root>
-            <name>7#5</name>
-            <eid>31830002630714</eid>
+            <harmonyInfo>
+              <name>7#5</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>CaajH8O+PYP_gT/+VCaKxMI</eid>
             </Harmony>
           <Tuplet>
-            <eid>2942052597806</eid>
+            <eid>V16jaCRvLCJ_72CiQwdNYFG</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -217,83 +223,88 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>2985002270835</eid>
+            <eid>VccAYGJPbAL_x9KELSAGsSO</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6485400617000</eid>
+              <eid>Os5kpFOGNQM_hGmVr76IQWO</eid>
               <text>more</text>
               </Lyrics>
             <Note>
-              <eid>2980707303444</eid>
+              <eid>d/FEYtXoi+P_TBAWsielQQO</eid>
               <Accidental>
                 <role>1</role>
                 <subtype>accidentalNatural</subtype>
-                <eid>31490700214288</eid>
+                <eid>T8/9rJixl+G_qhxVFvORzcP</eid>
                 </Accidental>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3045131812979</eid>
+            <eid>HX+pxQc+yUI_5dtYizw6FaE</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6536940224552</eid>
+              <eid>n52AFF5PVtK_UL+62kG9E4K</eid>
               <text>than</text>
               </Lyrics>
             <Note>
-              <eid>3040836845588</eid>
+              <eid>EELP7I9rt5H_i3Vt/b4YP5B</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31494995181584</eid>
+                <eid>GulkNFBoDpK_32F2uh1zEhF</eid>
                 </Accidental>
               <pitch>68</pitch>
               <tpc>22</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3096671420531</eid>
+            <eid>2uXXV85DQkE_nAnNnuExcTP</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6588479832104</eid>
+              <eid>pI2QIWPbUtJ_YX9IeNVJ6hB</eid>
               <text>you</text>
               </Lyrics>
             <Note>
-              <eid>3092376453140</eid>
+              <eid>XmrKNXfWBrJ_3EB0p+h3sfJ</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>G+1Asil4j3G_skrw7sZj5UF</eid>
         <voice>
           <Harmony>
-            <root>15</root>
-            <name>-7</name>
-            <eid>32049045962810</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>MVlrOB5FG2B_ZXM719/E86O</eid>
             </Harmony>
           <Chord>
-            <eid>3152505995379</eid>
+            <eid>tg8nwhYL3yF_UQQsCRrYhVL</eid>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>6631429505064</eid>
+              <eid>7nA5V5sS2qL_UKn6EA+mgSI</eid>
               <text>know,</text>
               </Lyrics>
             <Note>
-              <eid>3148211027988</eid>
+              <eid>2+mKtRL7qVM_aPCAakwq8MP</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>14</root>
-            <name>7</name>
-            <eid>32130650341434</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>14</root>
+              </harmonyInfo>
+            <eid>/It9hEeQrGE_CMTnm6VoXbG</eid>
             </Harmony>
           <Tuplet>
-            <eid>3234110373934</eid>
+            <eid>hXjG4T27tIF_pdcwRBhMmqJ</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -303,126 +314,133 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>3277060046963</eid>
+            <eid>ozZJW08vLCO_79sJivyBLCG</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6691559047208</eid>
+              <eid>0u7EexUxeVF_oi8ii7x6iCO</eid>
               <text>Man</text>
               </Lyrics>
             <Note>
-              <eid>3272765079572</eid>
+              <eid>+hjC6+GFSRH_RIVo7F+adoD</eid>
               <Accidental>
                 <role>1</role>
                 <subtype>accidentalNatural</subtype>
-                <eid>31499290148880</eid>
+                <eid>0L7xsOCvg5L_czYRMw79EqN</eid>
                 </Accidental>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3547642986611</eid>
+            <eid>D2TFe8RFjiD_akf4K68IJTL</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6743098654760</eid>
+              <eid>ZnOwqI0HKaP_TXsm9CJqbZM</eid>
               <text>o'</text>
               </Lyrics>
             <Note>
-              <eid>3543348019220</eid>
+              <eid>Shn3DrUN1FH_61GhWM/hlrL</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31503585116176</eid>
+                <eid>Xfj8SeLeIQI_YI1L2MG8FkK</eid>
                 </Accidental>
               <pitch>68</pitch>
               <tpc>22</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3599182594163</eid>
+            <eid>hBWlORvCHIJ_COlpdkVhChF</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6777458393128</eid>
+              <eid>z/fCyebkH3D_9EUV3h+AroO</eid>
               <text>my</text>
               </Lyrics>
             <Note>
-              <eid>3594887626772</eid>
+              <eid>4pj0QMt84xF_dym/bqihmIP</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>PmRvTUUXDLG_kEpK3ZEPybB</eid>
         <voice>
           <Harmony>
-            <root>13</root>
-            <name>^</name>
-            <eid>32263794327610</eid>
+            <harmonyInfo>
+              <name>^</name>
+              <root>13</root>
+              </harmonyInfo>
+            <eid>EVd/UjwFVHJ_StZGjzdRIqL</eid>
             </Harmony>
           <Chord>
-            <eid>3655017169011</eid>
+            <eid>u7rJQpx7Za_XxHjPMsVy5L</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6811818131496</eid>
+              <eid>oZxKQVfuygD_kR/fmLyGuv</eid>
               <text>heart,</text>
               </Lyrics>
             <Note>
-              <eid>3650722201620</eid>
+              <eid>aPo0EhaMSWH_GKE9jTK0JhF</eid>
               <pitch>72</pitch>
               <tpc>14</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3693671874675</eid>
+            <eid>iruxXO0nyZF_/THzkIDpgiK</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6880537608232</eid>
+              <eid>rD6OErMnWNL_FCdRXExf8dI</eid>
               <text>I</text>
               </Lyrics>
             <Note>
-              <eid>3689376907284</eid>
+              <eid>IbauHrGXsjE_eVcWXqbRNSG</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>18</root>
-            <name>-7</name>
-            <eid>32384053411898</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>18</root>
+              </harmonyInfo>
+            <eid>pmS06FWZiZN_UnvSp2EnoGD</eid>
             </Harmony>
           <Chord>
-            <eid>3740916514931</eid>
+            <eid>jxss3Rnf9MC_sFLkNOD5qzJ</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6914897346600</eid>
+              <eid>g5pbJRWs8NP_USTk1mKSMSD</eid>
               <text>love</text>
               </Lyrics>
             <Note>
-              <eid>3736621547540</eid>
+              <eid>KHvwvA612OK_jI+CAm7j+2L</eid>
               <Accidental>
                 <role>1</role>
                 <subtype>accidentalNatural</subtype>
-                <eid>31507880083472</eid>
+                <eid>j5k9XVk7xkP_Ph3GJL59B9</eid>
                 </Accidental>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>17</root>
-            <name>7</name>
-            <eid>32525787332666</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>17</root>
+              </harmonyInfo>
+            <eid>jBc6QEaydLB_zsWRMG4kX8G</eid>
             </Harmony>
           <Chord>
-            <eid>4032974291059</eid>
+            <eid>X8n/1NHResP_+7PZ0VT4lcK</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>6966436954152</eid>
+              <eid>Cgnv5AiHslI_fnralLCVviG</eid>
               <text>you</text>
               </Lyrics>
             <Note>
-              <eid>4028679323668</eid>
+              <eid>sM9uMvKgxJF_9Dr3Sb80mWK</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
@@ -430,36 +448,41 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>n9brQ3bc48G_v6XOcRevNnE</eid>
         <LayoutBreak>
-          <eid>31065498452049</eid>
+          <eid>OG8mEbNDq2J_8hLCRnkID6H</eid>
           <subtype>line</subtype>
           </LayoutBreak>
         <voice>
           <Harmony>
-            <root>16</root>
-            <name>-7</name>
-            <eid>32573031972922</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>16</root>
+              </harmonyInfo>
+            <eid>M64RkcQOPyI_xyzpbotmrAN</eid>
             </Harmony>
           <Chord>
-            <eid>4136053506163</eid>
+            <eid>GHkcdynBBUH_W7aPMUwij5C</eid>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>7009386627112</eid>
+              <eid>J9ArQfX+BkI_A7W5S6nbybG</eid>
               <text>so.</text>
               </Lyrics>
             <Note>
-              <eid>4131758538772</eid>
+              <eid>FrYYXoEonQF_XGgbs4S3jJH</eid>
               <pitch>62</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>13</root>
-            <name>-6</name>
-            <eid>32654636351546</eid>
+            <harmonyInfo>
+              <name>-6</name>
+              <root>13</root>
+              </harmonyInfo>
+            <eid>R9iR4euHRIF_aEAe2GNhdWJ</eid>
             </Harmony>
           <Tuplet>
-            <eid>4183298146350</eid>
+            <eid>UmZ+S46R+mH_XUxdH/6wkhE</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -469,80 +492,85 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>4243427688563</eid>
+            <eid>h8jUbQiu4iN_OZWm97jW07L</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>7052336300072</eid>
+              <eid>c8pe6hU4RCF_mpyEQo/2K5C</eid>
               <text>Late</text>
               </Lyrics>
             <Note>
-              <eid>4239132721172</eid>
+              <eid>a4Uz4Q4EJLI_XP5/mk35y0B</eid>
               <pitch>62</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4282082394227</eid>
+            <eid>Nx+k9SmGi/P_iPbN440nuSN</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>7112465842216</eid>
+              <eid>fpFerIjnaGD_SQ4UZb2A1+B</eid>
               <text>ly</text>
               </Lyrics>
             <Note>
-              <eid>4277787426836</eid>
+              <eid>6uRLnEk0qEM_slMjMBTRBLF</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>4312147165200</eid>
+                <eid>hWntG3a/tpC_z5QC0LNoJR</eid>
                 </Accidental>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4333622001779</eid>
+            <eid>GhXxD0QooIF_0k5AuhRm6yK</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>7155415515176</eid>
+              <eid>on2fNz3YgNJ_6UU0ZC5k2DK</eid>
               <text>I</text>
               </Lyrics>
             <Note>
-              <eid>4329327034388</eid>
+              <eid>M8gV7dsI3iF_vzlERZAf5fL</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>AV2TJZWPoZP_QBB7HMtpnsH</eid>
         <voice>
           <Harmony>
-            <root>15</root>
-            <name>7</name>
-            <eid>32779190403130</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>zQTz0PccguO_PQJrym+reNJ</eid>
             </Harmony>
           <Chord>
-            <eid>4389456576627</eid>
+            <eid>uONx34dt3NE_RrXfM4oJkSO</eid>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>7189775253544</eid>
+              <eid>CoAhWGi3a8L_y5yJdY1Z3mG</eid>
               <text>find</text>
               </Lyrics>
             <Note>
-              <eid>4385161609236</eid>
+              <eid>5wcFHremd+N_4V3k84Ui6YP</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>10</root>
-            <name>7#11</name>
-            <eid>32852204847162</eid>
+            <harmonyInfo>
+              <name>7#11</name>
+              <root>10</root>
+              </harmonyInfo>
+            <eid>cjXCGEfub+E_YykyfqBvAwL</eid>
             </Harmony>
           <Tuplet>
-            <eid>4488240824366</eid>
+            <eid>qD6eIT+Ni+D_OP6UM7aEOUM</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -552,83 +580,88 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>4531190497395</eid>
+            <eid>QNzvmAOCMYJ_zTbWeX4IFDH</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>7241314861096</eid>
+              <eid>3P+LWqlcYoM_orScahcTQtI</eid>
               <text>you're</text>
               </Lyrics>
             <Note>
-              <eid>4526895530004</eid>
+              <eid>/euMpPTm2MJ_AD002DG5IWL</eid>
               <Accidental>
                 <role>1</role>
                 <subtype>accidentalNatural</subtype>
-                <eid>4685809319952</eid>
+                <eid>ZogrhIF7PGI_Sbw52GBXkwC</eid>
                 </Accidental>
               <pitch>62</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4591320039539</eid>
+            <eid>yHZfktG1+RM_K/nD/ZtRsnH</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>7421703487528</eid>
+              <eid>niUVzxF/ZaO_X5dwwkqytAN</eid>
               <text>on</text>
               </Lyrics>
             <Note>
-              <eid>4587025072148</eid>
+              <eid>BGHVTWEmwKC_qQ1MVc0MnwC</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>4621384810512</eid>
+                <eid>YeDoNT/ZG9_1Ay6J7j2vaF</eid>
                 </Accidental>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4642859647091</eid>
+            <eid>Bn6qR0JQ/pB_ovElTjmZvAB</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>7456063225896</eid>
+              <eid>/ZVUelhg2R_4JjhSKNl2nK</eid>
               <text>my</text>
               </Lyrics>
             <Note>
-              <eid>4638564679700</eid>
+              <eid>jKQdh678IfI_xrx1HaKzRyH</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>oq5WEwKxmWC_k0svqFZc7oD</eid>
         <voice>
           <Harmony>
-            <root>16</root>
-            <name>-7</name>
-            <eid>33054068310074</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>16</root>
+              </harmonyInfo>
+            <eid>c0JE3rcBL+D_kUBrZloRLKM</eid>
             </Harmony>
           <Chord>
-            <eid>4741643894899</eid>
+            <eid>Vw99LaUAQAO_I6nOIHWa45N</eid>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>7490422964264</eid>
+              <eid>m17aG4CpFdM_MAmkeeSQWTH</eid>
               <text>mind,</text>
               </Lyrics>
             <Note>
-              <eid>4737348927508</eid>
+              <eid>iNIoobcwz5N_NYglMdE62bF</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>15</root>
-            <name>7</name>
-            <eid>33135672688698</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>Hl8BrRsPoZI_RGXRJ9dHyFB</eid>
             </Harmony>
           <Tuplet>
-            <eid>4857608011822</eid>
+            <eid>5GocI7A633I_Huy0W5po/II</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -638,84 +671,75 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>4982162063475</eid>
+            <eid>tkovy5lQWnN_5yCKM2ZTG+K</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>7550552506408</eid>
+              <eid>d/bJiKLbffO_ySUP3Cb6jJC</eid>
               <text>More</text>
               </Lyrics>
             <Note>
-              <eid>4977867096084</eid>
+              <eid>lnVIVNhWPB_ZUu9kcMYAYL</eid>
               <Accidental>
                 <role>1</role>
                 <subtype>accidentalNatural</subtype>
-                <eid>5111011082256</eid>
+                <eid>6DnS0D0aoJD_6qaWIP/exGL</eid>
                 </Accidental>
               <pitch>62</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>5016521801843</eid>
+            <eid>jokf1phs5qL_+3iB5wp9TCL</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>7610682048552</eid>
+              <eid>TUgMJnhaa5I_vHwXvnNwJYN</eid>
               <text>than</text>
               </Lyrics>
             <Note>
-              <eid>5012226834452</eid>
+              <eid>F5HII8MlrEI_HjzERS+eUcB</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>5046586572816</eid>
+                <eid>UF+/nE/ICVL_AXrxNmMhDyH</eid>
                 </Accidental>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>5068061409395</eid>
+            <eid>l25sAWJHv1B_EWzsZ8GixoP</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>7662221656104</eid>
+              <eid>18DTI9rRFzH_bvfBAGoqemC</eid>
               <text>you</text>
               </Lyrics>
             <Note>
-              <eid>5063766442004</eid>
+              <eid>5qZ4MwsZYAL_+Uc1XCTJ0sP</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>fB+cwlS5BKM_xJMLygjSjEB</eid>
         <voice>
           <Harmony>
-            <root>18</root>
-            <name>-7</name>
-            <eid>33251636805690</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>18</root>
+              </harmonyInfo>
+            <eid>Bn8onylOjCG_e8gDx/Qmm+J</eid>
             </Harmony>
           <Chord>
-            <eid>5153960755315</eid>
+            <eid>XI3jmHEW3HD_IOpmgd/tFSO</eid>
             <durationType>whole</durationType>
             <Lyrics>
-              <ticks>1920</ticks>
-              <ticks_f>4/4</ticks_f>
-              <eid>7705171329064</eid>
+              <eid>AWMb08KROaJ_jXx3L9QG7uL</eid>
               <text>know</text>
               </Lyrics>
             <Note>
-              <eid>5149665787924</eid>
-              <Spanner type="Tie">
-                <Tie>
-                  <eid>8972186681375</eid>
-                  </Tie>
-                <next>
-                  <location>
-                    <measures>1</measures>
-                    </location>
-                  </next>
-                </Spanner>
+              <eid>b1ATAejoBb_O7GeWHcew/G</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
@@ -724,50 +748,41 @@
             <fractions>-1/2</fractions>
             </location>
           <Harmony>
-            <root>17</root>
-            <name>7</name>
-            <eid>33337536151610</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>17</root>
+              </harmonyInfo>
+            <eid>oE7xKNe+nTF_HJRQycPB1KF</eid>
             </Harmony>
           </voice>
         </Measure>
       <Measure>
+        <eid>9hLmJh3etOK_d7C8eG1JU3</eid>
         <LayoutBreak>
-          <eid>31177167601745</eid>
+          <eid>hM7hjgsdTVP_U6nl+jy70nK</eid>
           <subtype>line</subtype>
           </LayoutBreak>
         <voice>
           <Harmony>
-            <root>16</root>
-            <name>-7</name>
-            <eid>33500744908858</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>16</root>
+              </harmonyInfo>
+            <eid>UMH/MZuJohC_63ef0YRVPLM</eid>
             </Harmony>
-          <Chord>
-            <eid>8821862826099</eid>
-            <durationType>quarter</durationType>
-            <Note>
-              <eid>8817567858708</eid>
-              <Spanner type="Tie">
-                <prev>
-                  <location>
-                    <measures>-1</measures>
-                    </location>
-                  </prev>
-                </Spanner>
-              <pitch>67</pitch>
-              <tpc>15</tpc>
-              </Note>
-            </Chord>
           <Rest>
-            <eid>8937826943002</eid>
-            <durationType>quarter</durationType>
+            <eid>FudV5XbHHkJ_RQY3FLIRovK</eid>
+            <durationType>half</durationType>
             </Rest>
           <Harmony>
-            <root>15</root>
-            <name>7</name>
-            <eid>33578054320186</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>s6YCffibdRO_ndgj7hO6+zG</eid>
             </Harmony>
           <Tuplet>
-            <eid>2319282339886</eid>
+            <eid>Bm8pkkZeT0P_74iCkfYyLgH</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -777,84 +792,85 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>2396591751283</eid>
+            <eid>eD21tEv1WtB_GdOYasdkI1N</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>9216999817256</eid>
+              <eid>KtWBmBqGrbN_8NYnSg+vE/K</eid>
               <text>Wheth</text>
               </Lyrics>
             <Note>
-              <eid>2392296783892</eid>
+              <eid>n9QqIcfXsfH_IhMuMqEh+vL</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>2430951489651</eid>
+            <eid>l/KWUzscLPD_HH92eKYP0EC</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>9354438770728</eid>
+              <eid>vWxZdtDDAfO_hEO+N3QKjFJ</eid>
               <text>er</text>
               </Lyrics>
             <Note>
-              <eid>2426656522260</eid>
+              <eid>J5X69vwba2J_z2DoTaQZhqD</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31516470018064</eid>
+                <eid>eookUbvmoKE_TkcFmIxGDdC</eid>
                 </Accidental>
               <pitch>68</pitch>
               <tpc>22</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>2710124363891</eid>
+            <eid>bDPJv1HTg9B_00Vykg/70RI</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>9397388443688</eid>
+              <eid>+UEVmkoAWvF_BPNnjA9eVnF</eid>
               <text>you're</text>
               </Lyrics>
             <Note>
-              <eid>2705829396500</eid>
+              <eid>fnGYWg6XDYM_il60BRrGSmB</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>bCoxZKjedJD_3xn9DL1kmyL</eid>
         <voice>
           <Harmony>
-            <root>14</root>
-            <name>6</name>
-            <eid>33694018437178</eid>
+            <harmonyInfo>
+              <name>6</name>
+              <root>14</root>
+              </harmonyInfo>
+            <eid>CmfCveR2FGC_XbWiNAKt/8D</eid>
             </Harmony>
-          <RehearsalMark>
-            <eid>37735582662711</eid>
-            <text>A2</text>
-            </RehearsalMark>
           <Chord>
-            <eid>2894807957619</eid>
+            <eid>on86P1uYhY_eQoCyxo+9kK</eid>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>9466107920424</eid>
+              <eid>W0CC1VD+jeM_q1TymJL24KO</eid>
               <text>right</text>
               </Lyrics>
             <Note>
-              <eid>2890512990228</eid>
+              <eid>H2GchBN3cR_Pl4B66lE+EH</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>15</root>
-            <name>7#5</name>
-            <eid>33844342292538</eid>
+            <harmonyInfo>
+              <name>7#5</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>ro1YBDUnzsD_L2qKYdxy/NC</eid>
             </Harmony>
           <Tuplet>
-            <eid>2942052597806</eid>
+            <eid>jqkT2T5huDP_QI93d9RKygL</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -864,85 +880,90 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>2985002270835</eid>
+            <eid>69l7gxGF6iM_5CtqrT4bd6L</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>9526237462568</eid>
+              <eid>s4txq/Aiv5C_Wvo3G1XAVHO</eid>
               <text>wheth</text>
               </Lyrics>
             <Note>
-              <eid>2980707303444</eid>
+              <eid>5UrwrcG6RYH_P7z/AUroPOI</eid>
               <Accidental>
                 <role>1</role>
                 <subtype>accidentalNatural</subtype>
-                <eid>31520764985360</eid>
+                <eid>y0hbTwYbBKI_Zgf0gAsUPNB</eid>
                 </Accidental>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3045131812979</eid>
+            <eid>cimsF+LpaHD_+dnPb6qNJ0B</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>9586367004712</eid>
+              <eid>7X1YGkbZue_E0/f1sf90gJ</eid>
               <text>er</text>
               </Lyrics>
             <Note>
-              <eid>3040836845588</eid>
+              <eid>gJvhQvtkmPG_NX+HvAMFDUL</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31525059952656</eid>
+                <eid>Bwqg9jmDexD_23hTNXitL+J</eid>
                 </Accidental>
               <pitch>68</pitch>
               <tpc>22</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3096671420531</eid>
+            <eid>KryGleSiBMH_ANzxneDPoFO</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>9629316677672</eid>
+              <eid>Hvg+hvfpi0J_Qp7YNs4sUVM</eid>
               <text>you're</text>
               </Lyrics>
             <Note>
-              <eid>3092376453140</eid>
+              <eid>StisR+bONeD_sa8ZHDtIgGN</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>EQ6NdZugVBI_WpaLZhi9SpO</eid>
         <voice>
           <Harmony>
-            <root>15</root>
-            <name>-7</name>
-            <eid>34183644708922</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>yqq1JJ4S8XI_83AQNq6WqT</eid>
             </Harmony>
           <Chord>
-            <eid>3152505995379</eid>
+            <eid>swVWEy4bbyI_wqtncBKowRP</eid>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>9698036154408</eid>
+              <eid>FFZ0LCQ5XmB_nCHYR79G8SD</eid>
               <text>wrong,</text>
               </Lyrics>
             <Note>
-              <eid>3148211027988</eid>
+              <eid>6Iuas8kOG8J_UD2arjo+HSO</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>14</root>
-            <name>7</name>
-            <eid>34265249087546</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>14</root>
+              </harmonyInfo>
+            <eid>aB/hl+UBU0C_hFzM63/nZTP</eid>
             </Harmony>
           <Tuplet>
-            <eid>3234110373934</eid>
+            <eid>ahaRUP6lUqH_/KiLV9JZCJB</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -952,127 +973,134 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>3277060046963</eid>
+            <eid>lwjW0UzUwn_n+Y+Vm0kkCN</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>9783935500328</eid>
+              <eid>j1GzmILRg+P_MBMO1GiDeJF</eid>
               <text>Man</text>
               </Lyrics>
             <Note>
-              <eid>3272765079572</eid>
+              <eid>HFDQkDvWXUE_SUIjX58jHcB</eid>
               <Accidental>
                 <role>1</role>
                 <subtype>accidentalNatural</subtype>
-                <eid>31533649887248</eid>
+                <eid>vgOfnup1pNP_enzkUZQv45J</eid>
                 </Accidental>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3547642986611</eid>
+            <eid>ovkKCHlNQ3C_QPDFEh4++CL</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>9835475107880</eid>
+              <eid>MFmKBxHRYNK_TDhfnRe67OP</eid>
               <text>o'</text>
               </Lyrics>
             <Note>
-              <eid>3543348019220</eid>
+              <eid>Y+c5pyTU2rD_AruqWkH/feP</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31537944854544</eid>
+                <eid>vFZZYeorZgB_FToSK8RETJM</eid>
                 </Accidental>
               <pitch>68</pitch>
               <tpc>22</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3599182594163</eid>
+            <eid>MD8z+kWfacM_mnY8HhnKB0N</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>9869834846248</eid>
+              <eid>tvSm/vLQz9P_xUDFPSGCWo</eid>
               <text>my</text>
               </Lyrics>
             <Note>
-              <eid>3594887626772</eid>
+              <eid>K+GAxfilSPH_h+e4xQurzqP</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>U2WQavXiZvJ_4HmkdcmAhZD</eid>
         <voice>
           <Harmony>
-            <root>13</root>
-            <name>^</name>
-            <eid>34381213204538</eid>
+            <harmonyInfo>
+              <name>^</name>
+              <root>13</root>
+              </harmonyInfo>
+            <eid>/UUuIiusj1I_S7VninMCVFF</eid>
             </Harmony>
           <Chord>
-            <eid>3655017169011</eid>
+            <eid>pxmQ5ZY71SC_HBreIuBcU2E</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>9904194584616</eid>
+              <eid>WEQ9bNtJ1NG_OoZpxV2/jvL</eid>
               <text>heart,</text>
               </Lyrics>
             <Note>
-              <eid>3650722201620</eid>
+              <eid>rY640QXSn+J_sxq4ewt0FjI</eid>
               <pitch>72</pitch>
               <tpc>14</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3693671874675</eid>
+            <eid>svZE9wtPtuJ_tfLSNFsy48K</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>9972914061352</eid>
+              <eid>ZB8YJZ/R1pH_MVwpGYPaC5E</eid>
               <text>I'll</text>
               </Lyrics>
             <Note>
-              <eid>3689376907284</eid>
+              <eid>qa0KMeg8hiE_pGmK4aKU/PK</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>18</root>
-            <name>-7</name>
-            <eid>34475702485050</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>18</root>
+              </harmonyInfo>
+            <eid>Bgawt3BsiWJ_M5WxioMeXJE</eid>
             </Harmony>
           <Chord>
-            <eid>3740916514931</eid>
+            <eid>P5AvtOKLwAK_JGkTS848XCF</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>10033043603496</eid>
+              <eid>Z3zPLbQ8abO_eHm8lPuxmVH</eid>
               <text>string</text>
               </Lyrics>
             <Note>
-              <eid>3736621547540</eid>
+              <eid>F/Csu6WahI_Zt40N5AO/3J</eid>
               <Accidental>
                 <role>1</role>
                 <subtype>accidentalNatural</subtype>
-                <eid>31542239821840</eid>
+                <eid>DBsev/fwuZO_gO2WQ+ck0aG</eid>
                 </Accidental>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>17</root>
-            <name>7</name>
-            <eid>34531537059898</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>17</root>
+              </harmonyInfo>
+            <eid>Y8OX0xCW8RD_9bq4w31sLYG</eid>
             </Harmony>
           <Chord>
-            <eid>4032974291059</eid>
+            <eid>0rB+x6mQc6H_G4+4MFYoezK</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>10101763080232</eid>
+              <eid>ixwRIVOoiiM_OfbDYiBLqZE</eid>
               <text>a</text>
               </Lyrics>
             <Note>
-              <eid>4028679323668</eid>
+              <eid>PJ4cwJMiCNH_yw+HRpVYX8O</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
@@ -1080,37 +1108,42 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>pm/InJWP6GL_E6u8zeWQvjL</eid>
         <LayoutBreak>
-          <eid>31250182045777</eid>
+          <eid>hnxfj9y1zCE_mJJ/jpj0RJP</eid>
           <subtype>line</subtype>
           </LayoutBreak>
         <voice>
           <Harmony>
-            <root>16</root>
-            <name>-7</name>
-            <eid>34578781700154</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>16</root>
+              </harmonyInfo>
+            <eid>IvCutesaCIF_TZvNeY6maDK</eid>
             </Harmony>
           <Chord>
-            <eid>4136053506163</eid>
+            <eid>6pt1Ltl5QCK_9N4dM7KmXyJ</eid>
             <durationType>half</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>10187662426152</eid>
+              <eid>Y8+ybyr55cF_Unq1BjPT/fO</eid>
               <text>long.</text>
               </Lyrics>
             <Note>
-              <eid>4131758538772</eid>
+              <eid>LwssEKSl7oJ_9//9uj+lsuO</eid>
               <pitch>62</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>13</root>
-            <name>-6</name>
-            <eid>34660386078778</eid>
+            <harmonyInfo>
+              <name>-6</name>
+              <root>13</root>
+              </harmonyInfo>
+            <eid>lk97DxuRfpF_4/bZebYqdwH</eid>
             </Harmony>
           <Tuplet>
-            <eid>4183298146350</eid>
+            <eid>l4mFIo+sK7D_UObf9d3DHS</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -1120,78 +1153,83 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>4243427688563</eid>
+            <eid>DGysOxxss9B_8Z+L+qf3FOJ</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>10260676870184</eid>
+              <eid>XLTxXGW2O7_Ow91q1iCdTJ</eid>
               <text>You</text>
               </Lyrics>
             <Note>
-              <eid>4239132721172</eid>
+              <eid>T6SEf/vFk+F_/Ph2TkQLscP</eid>
               <pitch>62</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4282082394227</eid>
+            <eid>hO1HIdtl0jO_BTfwVURZ8iN</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>10312216477736</eid>
+              <eid>2qGBHmTzkTF_VEnftc1yTgJ</eid>
               <text>need</text>
               </Lyrics>
             <Note>
-              <eid>4277787426836</eid>
+              <eid>8haoVCz/uQ_Di/4HKxJT1J</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>4312147165200</eid>
+                <eid>FUFpJnUaJDE_gRm3Bdt5yZI</eid>
                 </Accidental>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4333622001779</eid>
+            <eid>2Q05+lHxvND_alm/lHLmNFG</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>10363756085288</eid>
+              <eid>4pcnn0zIw9M_JqBQV++RS+O</eid>
               <text>me</text>
               </Lyrics>
             <Note>
-              <eid>4329327034388</eid>
+              <eid>jmJcoiSeRyK_Onl9phnNRWL</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>IWLwDXLCB4K_n1z0UF4NBhJ</eid>
         <voice>
           <Harmony>
-            <root>18</root>
-            <name>-7</name>
-            <eid>34802119999546</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>18</root>
+              </harmonyInfo>
+            <eid>95R9jhRyyvJ_NclH6zzY6AH</eid>
             </Harmony>
           <Chord>
-            <eid>4389456576627</eid>
+            <eid>aX+/kbueUAP_6dW9QSBySVM</eid>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>11012296146984</eid>
+              <eid>QqwkaONqfOO_L3gqk9xyYsI</eid>
               <text>so</text>
               </Lyrics>
             <Note>
-              <eid>4385161609236</eid>
+              <eid>2MNUx65idLG_ba1RweNjzpJ</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>17</root>
-            <name>7</name>
-            <eid>34883724378170</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>17</root>
+              </harmonyInfo>
+            <eid>2sZH+wxtKlH_BfNXg5Z0PiP</eid>
             </Harmony>
           <Tuplet>
-            <eid>4488240824366</eid>
+            <eid>ibU82pUuwAO_J7DTmxBw3fM</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -1201,87 +1239,92 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>4531190497395</eid>
+            <eid>dAdeZnmjmyI_txIcDolkwOI</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>11046655885352</eid>
+              <eid>ZC0wS0tzT4D_aROyTGudDG</eid>
               <text>More</text>
               </Lyrics>
             <Note>
-              <eid>4526895530004</eid>
+              <eid>Mplg0tBYXd_1HoN8Cum2BH</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4591320039539</eid>
+            <eid>QA/gVSj5UfH_elEPm5ZuUjO</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>11106785427496</eid>
+              <eid>HQkvIc94RGC_VPnhkNY7CKD</eid>
               <text>than</text>
               </Lyrics>
             <Note>
-              <eid>4587025072148</eid>
+              <eid>5gls5Vo66wE_TQEQtYV5Hd</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31546534789136</eid>
+                <eid>OvkGNA+Z78G_lBmhrj7vquC</eid>
                 </Accidental>
               <pitch>68</pitch>
               <tpc>22</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4642859647091</eid>
+            <eid>rcOJlgj+/SM_2gIP9UQI8GC</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>11162620002344</eid>
+              <eid>OzlMQF4eWnJ_1ERTMSrWMPE</eid>
               <text>you'll</text>
               </Lyrics>
             <Note>
-              <eid>4638564679700</eid>
+              <eid>fJAHSwAN8mE_8RmGpu+kLYJ</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>wfiidJylj3J_PdxBPFv5LJI</eid>
         <voice>
           <Harmony>
-            <root>16</root>
-            <name>-7</name>
-            <eid>35016868364346</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>16</root>
+              </harmonyInfo>
+            <eid>JLG2GR8dd2N_p0ez9ovibWD</eid>
             </Harmony>
           <Chord>
-            <eid>10582799417459</eid>
+            <eid>dOc3jq3UlgK_IokOareWQKB</eid>
             <durationType>half</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>11231339479080</eid>
+              <eid>+5KcTjPXmMG_sRNJC6T2DxL</eid>
               <text>ev</text>
               </Lyrics>
             <Note>
-              <eid>10578504450068</eid>
+              <eid>ZuXnL/35jcE_u0eHGoHmuWC</eid>
               <pitch>72</pitch>
               <tpc>14</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>15</root>
-            <name>7</name>
-            <eid>35098472742970</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>b0kR2PU5xcE_Kn8qCnVKNJ</eid>
             </Harmony>
           <Chord>
-            <eid>10754598109299</eid>
+            <eid>kME0bfwdA+C_71Z4fv+QvfN</eid>
             <durationType>half</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>11265699217448</eid>
+              <eid>ijktlr9e+qN_qczfbTe5nwL</eid>
               <text>er</text>
               </Lyrics>
             <Note>
-              <eid>10750303141908</eid>
+              <eid>yBXL+POMXSD_gesO5wO2PNM</eid>
               <pitch>74</pitch>
               <tpc>16</tpc>
               </Note>
@@ -1289,33 +1332,24 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>PUOgY19dfSB_OVIYIkY667N</eid>
         <voice>
           <Harmony>
-            <root>14</root>
-            <name>6</name>
-            <eid>35171487187002</eid>
+            <harmonyInfo>
+              <name>6</name>
+              <root>14</root>
+              </harmonyInfo>
+            <eid>3nzU92v+8QD_ZkVWoKjihYO</eid>
             </Harmony>
           <Chord>
-            <eid>10827612553331</eid>
+            <eid>GjURQSWgHqJ_HfaHZ7uqrcK</eid>
             <durationType>whole</durationType>
             <Lyrics>
-              <ticks>1920</ticks>
-              <ticks_f>4/4</ticks_f>
-              <eid>11308648890408</eid>
+              <eid>vxsI1phkLhL_4NAA5SsWAyG</eid>
               <text>know.</text>
               </Lyrics>
             <Note>
-              <eid>10823317585940</eid>
-              <Spanner type="Tie">
-                <Tie>
-                  <eid>10977936408607</eid>
-                  </Tie>
-                <next>
-                  <location>
-                    <measures>1</measures>
-                    </location>
-                  </next>
-                </Spanner>
+              <eid>yiYwKb8JdgH_UV/L+riaUXP</eid>
               <pitch>72</pitch>
               <tpc>14</tpc>
               </Note>
@@ -1323,94 +1357,83 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>9MbTm4lrgx_rzU7ipugwSP</eid>
         <LayoutBreak>
-          <eid>31310311587921</eid>
+          <eid>cVt3LsMa2SE_C2JGyIRdsSC</eid>
           <subtype>line</subtype>
           </LayoutBreak>
         <voice>
           <Harmony>
-            <root>20</root>
-            <name>07</name>
-            <eid>35313221107770</eid>
+            <harmonyInfo>
+              <name>07</name>
+              <root>20</root>
+              </harmonyInfo>
+            <eid>ZTiqDBhcu/_pMF6VyiCOJG</eid>
             </Harmony>
-          <Chord>
-            <eid>10913511899251</eid>
-            <durationType>quarter</durationType>
-            <Note>
-              <eid>10909216931860</eid>
-              <Spanner type="Tie">
-                <prev>
-                  <location>
-                    <measures>-1</measures>
-                    </location>
-                  </prev>
-                </Spanner>
-              <pitch>72</pitch>
-              <tpc>14</tpc>
-              </Note>
-            </Chord>
           <Rest>
-            <eid>10947871637530</eid>
-            <durationType>quarter</durationType>
+            <eid>sUuuOaTeaVJ_suRhgSIVsqN</eid>
+            <durationType>half</durationType>
             </Rest>
           <Harmony>
-            <root>19</root>
-            <name>7b13</name>
-            <eid>35515084570682</eid>
+            <harmonyInfo>
+              <name>7b13</name>
+              <root>19</root>
+              </harmonyInfo>
+            <eid>ub8Sq2K+/oF_B+8Ep+gpDDN</eid>
             </Harmony>
           <Chord>
-            <eid>14723147890803</eid>
+            <eid>KcZXOwLMlLM_l8RbKJNwkgB</eid>
             <durationType>eighth</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>27483495727144</eid>
+              <eid>r8Z7ubUFMzO_oPzcz5vkRID</eid>
               <text>Lov</text>
               </Lyrics>
             <Note>
-              <eid>14718852923412</eid>
+              <eid>6owFkQ60uSD_jXe5U2DqhgJ</eid>
               <pitch>71</pitch>
               <tpc>19</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>14766097563763</eid>
+            <eid>dTVHHUng3wO_Yua5qzPxL3O</eid>
             <durationType>eighth</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>27535035334696</eid>
+              <eid>1cre3pp6aAB_B3WoWw2VwVI</eid>
               <text>ing</text>
               </Lyrics>
             <Note>
-              <eid>14761802596372</eid>
+              <eid>nYcYNSB7GUJ_dPN9TQSDhlB</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>14809047236723</eid>
+            <eid>s7ckmSqGi+H_cZXFtsMGM4B</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>27586574942248</eid>
+              <eid>oM09tpC6VMC_TSQcV8Gv54K</eid>
               <text>you</text>
               </Lyrics>
             <Note>
-              <eid>14804752269332</eid>
+              <eid>RFa/LXmKMpK_NyH1ipbVB6P</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>14847701942387</eid>
+            <eid>fvviiCPSsTI_+qAiagwFh9J</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>27629524615208</eid>
+              <eid>yrWFLey0EIH_KiJPktsh6YO</eid>
               <text>the</text>
               </Lyrics>
             <Note>
-              <eid>14843406974996</eid>
+              <eid>l00PVoXH9OD_meNtz+GCCzF</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31555124723728</eid>
+                <eid>fmOFgJQpP6H_pqsu54HtEZN</eid>
                 </Accidental>
               <pitch>66</pitch>
               <tpc>20</tpc>
@@ -1419,86 +1442,87 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>IxSsBE4HBYD_U/8j9a0v7kB</eid>
         <voice>
           <Harmony>
-            <root>18</root>
-            <name>-7</name>
-            <eid>35613868818490</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>18</root>
+              </harmonyInfo>
+            <eid>D33VEY9uMu_8J/vAWVTFgH</eid>
             </Harmony>
-          <RehearsalMark>
-            <eid>37765647433783</eid>
-            <text>B</text>
-            </RehearsalMark>
           <Chord>
-            <eid>14942191222899</eid>
+            <eid>mBrLe7w0CrK_RNDHws+x8jD</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>27672474288168</eid>
+              <eid>qAAF+Uds6GI_j/W6XWEoyDM</eid>
               <text>way</text>
               </Lyrics>
             <Note>
-              <eid>14937896255508</eid>
+              <eid>U8ILnyDmqZD_PpeN9JUfhJF</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>15006615732339</eid>
+            <eid>PHhK9vmLmIK_m1I9lapym/</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>27715423961128</eid>
+              <eid>3DXu5xDWXUM_hlXuXCo4VmE</eid>
               <text>that</text>
               </Lyrics>
             <Note>
-              <eid>15002320764948</eid>
+              <eid>IM4mdPVjxSD_E/AhGpv7++F</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>15049565405299</eid>
+            <eid>PbsWZiuUxTL_I7gBtfRgxjO</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>27766963568680</eid>
+              <eid>MLtdi/yTH2M_Efo47UCmZfO</eid>
               <text>I</text>
               </Lyrics>
             <Note>
-              <eid>15045270437908</eid>
+              <eid>0eZBBWcW45L_LTI8bg+oq8I</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>38186554228752</eid>
+                <eid>FsAMdZXQzOD_jvnsAMmJAeC</eid>
                 </Accidental>
               <pitch>66</pitch>
               <tpc>20</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>21</root>
-            <name>07</name>
-            <eid>35704063131706</eid>
+            <harmonyInfo>
+              <name>07</name>
+              <root>21</root>
+              </harmonyInfo>
+            <eid>tgyAJkwaXDE_NoM3ff0c0xH</eid>
             </Harmony>
           <Chord>
-            <eid>15109694947443</eid>
+            <eid>W5HfnfT2p3I_gqt3E5xkeXN</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>27801323307048</eid>
+              <eid>jia6pN4x40F_ra1LVEnBdcL</eid>
               <text>do</text>
               </Lyrics>
             <Note>
-              <eid>15105399980052</eid>
+              <eid>HvUdcvXRMiL_0AS3SGKWCsN</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>15255723835507</eid>
+            <eid>uAh95fCvi9P_2NxeSATEFEM</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>27835683045416</eid>
+              <eid>CZhMSu/2IkO_fjAeJTpkslG</eid>
               <text>There's</text>
               </Lyrics>
             <Note>
-              <eid>15251428868116</eid>
+              <eid>IgZOkfoXbxD_ds/NdCHJhnJ</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
@@ -1506,98 +1530,103 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>HuWyo7WqSYH_sB4dUTuyxhI</eid>
         <voice>
           <Harmony>
-            <root>20</root>
-            <name>07</name>
-            <eid>35828617183290</eid>
+            <harmonyInfo>
+              <name>07</name>
+              <root>20</root>
+              </harmonyInfo>
+            <eid>/TZmW6gDoQG_hrBjgoLZWlG</eid>
             </Harmony>
           <Chord>
-            <eid>15311558410355</eid>
+            <eid>mQbBw5T+sYB_Dz/oXg/XFUD</eid>
             <durationType>eighth</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>27921582391336</eid>
+              <eid>olPOoD3YmZ_/Eordgrc2DN</eid>
               <text>noth</text>
               </Lyrics>
             <Note>
-              <eid>15307263442964</eid>
+              <eid>hpYbrZ0QIFJ_MvhCw9+3lID</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31563714658320</eid>
+                <eid>/htKhUsqx9L_ATtgkeNDCaE</eid>
                 </Accidental>
               <pitch>66</pitch>
               <tpc>20</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>15440407429235</eid>
+            <eid>kf+k6z1gU7G_t4RGmWj4HvL</eid>
             <durationType>eighth</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>28179280429096</eid>
+              <eid>PH4aO0IIVX_2n4GEHrscyP</eid>
               <text>ing</text>
               </Lyrics>
             <Note>
-              <eid>15436112461844</eid>
+              <eid>cR8FkJu3caK_3JjlnveNNyN</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>15487652069491</eid>
+            <eid>bBVt9EE/+7C_NUEWSpbS1EB</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>28230820036648</eid>
+              <eid>ewC0UWU5F6K_wdy4AcD7/pD</eid>
               <text>I</text>
               </Lyrics>
             <Note>
-              <eid>15483357102100</eid>
+              <eid>eFU2lhTQAOC_cYI5gcEGJnI</eid>
               <pitch>62</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>15522011807859</eid>
+            <eid>ywmXDkwG4KN_u6LPgtYuMBO</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>28265179775016</eid>
+              <eid>KGO/cITjCI_voBztXRAFaK</eid>
               <text>can</text>
               </Lyrics>
             <Note>
-              <eid>15517716840468</eid>
+              <eid>jKp8wiIMB8F_bTsUuphufSE</eid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>19</root>
-            <name>7#9</name>
-            <eid>35966056136762</eid>
+            <harmonyInfo>
+              <name>7#9</name>
+              <root>19</root>
+              </harmonyInfo>
+            <eid>Pje7POyNnnP_r30AT26vNfF</eid>
             </Harmony>
           <Chord>
-            <eid>15599321219187</eid>
+            <eid>S7HQORbzdMG_3llB6yj/SDI</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>28308129447976</eid>
+              <eid>1wzf4DM54CL_k9oovxctDCG</eid>
               <text>do</text>
               </Lyrics>
             <Note>
-              <eid>15595026251796</eid>
+              <eid>Yyx9KLjiW3D_Wk+C0/2WdUN</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>15633680957555</eid>
+            <eid>am+i03I+rNK_OykeBuEmm8H</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>28342489186344</eid>
+              <eid>UY2/TKqUTL_X71cMjwBmhH</eid>
               <text>a</text>
               </Lyrics>
             <Note>
-              <eid>15629385990164</eid>
+              <eid>yoDGDaPozyM_ZddnmU8J4ZJ</eid>
               <pitch>62</pitch>
               <tpc>16</tpc>
               </Note>
@@ -1605,49 +1634,39 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>75R4oUeJ6cB_vD1kEISIvLO</eid>
         <voice>
           <Harmony>
-            <root>18</root>
-            <name>-7</name>
-            <eid>36103495090234</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>18</root>
+              </harmonyInfo>
+            <eid>NbFWk4iY5LG_Pgl5/QITZzE</eid>
             </Harmony>
           <Chord>
-            <eid>15689515532403</eid>
+            <eid>U0madQAPajF_VkV5lOTsZTH</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>28368258990120</eid>
+              <eid>dvBJ1Bhw0lO_szd2GhuglwI</eid>
               <text>bout</text>
               </Lyrics>
             <Note>
-              <eid>15685220565012</eid>
+              <eid>OPTHdnYpe8F_AzlAgO5ZbkK</eid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>15728170238067</eid>
+            <eid>QDGBV2ByY8N_sYhOdQf65+D</eid>
             <dots>1</dots>
             <durationType>half</durationType>
             <Lyrics>
-              <ticks>1440</ticks>
-              <ticks_f>3/4</ticks_f>
-              <eid>28428388532264</eid>
+              <eid>pFPKxWsANGL_Osf2GSzoLkM</eid>
               <text>it,</text>
               </Lyrics>
             <Note>
-              <eid>15723875270676</eid>
-              <Spanner type="Tie">
-                <Tie>
-                  <eid>15865609191455</eid>
-                  </Tie>
-                <next>
-                  <location>
-                    <measures>1</measures>
-                    <fractions>-1/4</fractions>
-                    </location>
-                  </next>
-                </Spanner>
+              <eid>dJYQAsFhRu_ILpvYM2cy3</eid>
               <pitch>59</pitch>
               <tpc>19</tpc>
               </Note>
@@ -1655,92 +1674,80 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>7vi5Gd5rFiL_NrY8ZYPTnPP</eid>
         <LayoutBreak>
-          <eid>31344671326289</eid>
+          <eid>gwIW/J2IvmE_dzTct9bRj6G</eid>
           <subtype>line</subtype>
           </LayoutBreak>
         <voice>
           <Harmony>
-            <root>17</root>
-            <name>-7</name>
-            <eid>36258113912890</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>17</root>
+              </harmonyInfo>
+            <eid>9+KQ67ULRwP_i4nRh0/IRyK</eid>
             </Harmony>
-          <Chord>
-            <eid>15818364551283</eid>
-            <durationType>quarter</durationType>
-            <Note>
-              <eid>15814069583892</eid>
-              <Spanner type="Tie">
-                <prev>
-                  <location>
-                    <measures>-1</measures>
-                    <fractions>1/4</fractions>
-                    </location>
-                  </prev>
-                </Spanner>
-              <pitch>59</pitch>
-              <tpc>19</tpc>
-              </Note>
-            </Chord>
           <Rest>
-            <eid>15796889714714</eid>
-            <durationType>quarter</durationType>
+            <eid>+FUpPz58/u_iJn27ZaGEJH</eid>
+            <durationType>half</durationType>
             </Rest>
           <Harmony>
-            <root>16</root>
-            <name>7</name>
-            <eid>36335423324218</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>16</root>
+              </harmonyInfo>
+            <eid>Ci9CyxbeHCI_zua/cgtVo8P</eid>
             </Harmony>
           <Chord>
-            <eid>19683835117683</eid>
+            <eid>7lctslBz3KJ_bMg3fHvmSLE</eid>
             <durationType>eighth</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>28591597289512</eid>
+              <eid>xHg8Zhy6kgP_Nw86Dq3TyJO</eid>
               <text>Lov</text>
               </Lyrics>
             <Note>
-              <eid>19679540150292</eid>
+              <eid>u0ZtyUbwwzN_dPNekxQZ75H</eid>
               <pitch>74</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>19735374725235</eid>
+            <eid>U5oJngO4tOP_1WMNvHoSCME</eid>
             <durationType>eighth</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>28643136897064</eid>
+              <eid>1MkdUnJGVbF_zWdfVwGf0CK</eid>
               <text>ing</text>
               </Lyrics>
             <Note>
-              <eid>19731079757844</eid>
+              <eid>xyzLWd/tfVJ_2vzOfWj24b</eid>
               <pitch>72</pitch>
               <tpc>14</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>19786914332787</eid>
+            <eid>zpO65FQtGrH_4NAs59P88uG</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>28711856373800</eid>
+              <eid>uPymyeI/K0O_vEjiIdUKFLP</eid>
               <text>may</text>
               </Lyrics>
             <Note>
-              <eid>19782619365396</eid>
+              <eid>gfbozgcqwrJ_CbU406pBFHC</eid>
               <pitch>71</pitch>
               <tpc>19</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>19825569038451</eid>
+            <eid>rWzzgEhVLpI_qVXst7Y72FP</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>28754806046760</eid>
+              <eid>ua8rf7CKeyE_6knpIisExbG</eid>
               <text>be</text>
               </Lyrics>
             <Note>
-              <eid>19821274071060</eid>
+              <eid>6kTgrl/tE1F_AGGz5wumDpO</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
@@ -1748,78 +1755,83 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>qmaM/ma2JcJ_3pwn5gFLSJC</eid>
         <voice>
           <Harmony>
-            <root>15</root>
-            <name>^</name>
-            <eid>36447092473914</eid>
+            <harmonyInfo>
+              <name>^</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>c5nWqkOxQLN_i01OSYvNneM</eid>
             </Harmony>
           <Chord>
-            <eid>24026047053939</eid>
+            <eid>8t9/IGQRb9L_4Rb9kVkENK</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>28789165785128</eid>
+              <eid>mifGtoxSj6J_b377P0/KgNP</eid>
               <text>all</text>
               </Lyrics>
             <Note>
-              <eid>24021752086548</eid>
+              <eid>spZuaqIKkWG_WBEvb7Fl/jP</eid>
               <pitch>72</pitch>
               <tpc>14</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>24292335026291</eid>
+            <eid>c3zYGNdTWEO_U1LbcV8eRvE</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>28832115458088</eid>
+              <eid>dxN+196MZGG_eyNNC9OSN7M</eid>
               <text>you</text>
               </Lyrics>
             <Note>
-              <eid>24288040058900</eid>
+              <eid>1mF363GtOrO_lSOr0EW7vg</eid>
               <pitch>71</pitch>
               <tpc>19</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>24339579666547</eid>
+            <eid>OKk8KdVCNSD_X8K5ZwZL39D</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>28875065131048</eid>
+              <eid>5W9DP9ULlcE_HTXyLRvuanH</eid>
               <text>can</text>
               </Lyrics>
             <Note>
-              <eid>24335284699156</eid>
+              <eid>UkoN1P9XVhI_0w5PtN4VfEE</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>18</root>
-            <name>-7</name>
-            <eid>36563056590906</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>18</root>
+              </harmonyInfo>
+            <eid>YgrPUo7O9RC_x5Ll5L2TW2L</eid>
             </Harmony>
           <Chord>
-            <eid>24571507900531</eid>
+            <eid>R48vAqX7ivF_LuSs7MB/O8D</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>28918014804008</eid>
+              <eid>JsbviZLzW5D_GolwqE+59pJ</eid>
               <text>give</text>
               </Lyrics>
             <Note>
-              <eid>24567212933140</eid>
+              <eid>LUmADFiSnyE_Rzv+XA14rBP</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>24610162606195</eid>
+            <eid>OAv0U7wLxvE_3xbi9i6xKtM</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>28969554411560</eid>
+              <eid>PnT4CYWCtbO_Jndvq+3J1qF</eid>
               <text>but</text>
               </Lyrics>
             <Note>
-              <eid>24605867638804</eid>
+              <eid>H+n+pa8EXuI_9Ddgq88aG9J</eid>
               <pitch>71</pitch>
               <tpc>19</tpc>
               </Note>
@@ -1827,98 +1839,103 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>6Pzd9h9JGFH_zkfifr2SHeG</eid>
         <voice>
           <Harmony>
-            <root>17</root>
-            <name>-7</name>
-            <eid>36640366002234</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>17</root>
+              </harmonyInfo>
+            <eid>Gz0cCvBbdz_8i8L7BkYPcK</eid>
             </Harmony>
           <Chord>
-            <eid>25129853649011</eid>
+            <eid>CCGxgl7qksK_EFyFKylV0tD</eid>
             <durationType>eighth</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>29012504084520</eid>
+              <eid>iGPBBwENAfB_5S5Hr+IvUiM</eid>
               <text>hon</text>
               </Lyrics>
             <Note>
-              <eid>25125558681620</eid>
+              <eid>HJTCP4IsMxM_WxAVwn8OjLL</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>25185688223859</eid>
+            <eid>g8isqZlAMXG_qdCdIxvFC4</eid>
             <durationType>eighth</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>29055453757480</eid>
+              <eid>ikYmOIIIAxB_tnNflgl+NgH</eid>
               <text>ey</text>
               </Lyrics>
             <Note>
-              <eid>25181393256468</eid>
+              <eid>4M4sMcnZnhD_SGi6gwNE27F</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>25232932864115</eid>
+            <eid>Kkre/GSB/ZN_67RlbucIcMF</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>29098403430440</eid>
+              <eid>tbgbbONnswG_PBkA39hEmGJ</eid>
               <text>I</text>
               </Lyrics>
             <Note>
-              <eid>25228637896724</eid>
+              <eid>MfvFqPcf2kF_XuPsZIYyixO</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31589484462096</eid>
+                <eid>CBcI30/uvAE_0FznD2M3DAB</eid>
                 </Accidental>
               <pitch>66</pitch>
               <tpc>20</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>25284472471667</eid>
+            <eid>UJnm0Mg9k/J_CvOnRjVwl+C</eid>
             <durationType>eighth</durationType>
             <Lyrics>
-              <eid>29132763168808</eid>
+              <eid>xMXFE7NCxKP_gqDDp+ih6FB</eid>
               <text>can't</text>
               </Lyrics>
             <Note>
-              <eid>25280177504276</eid>
+              <eid>5Z76WOgzIML_sHw5w7SzQ7O</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>16</root>
-            <name>7</name>
-            <eid>36760625086522</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>16</root>
+              </harmonyInfo>
+            <eid>tASBJ2LwuM_xhxcDWgll7D</eid>
             </Harmony>
           <Chord>
-            <eid>25507810771059</eid>
+            <eid>P0hzJooe6WB_7HKDT9JccgL</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>29227252449320</eid>
+              <eid>CfzPbuFJOgG_8clYfptoZIN</eid>
               <text>live</text>
               </Lyrics>
             <Note>
-              <eid>25503515803668</eid>
+              <eid>sE8X+FzXQLH_amZBVZzPdnD</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>25542170509427</eid>
+            <eid>zEQTaxxDPPE_7jiypUHJ3dE</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>29278792056872</eid>
+              <eid>N2VOXXdJmsM_7FsKHXBKH6I</eid>
               <text>with</text>
               </Lyrics>
             <Note>
-              <eid>25537875542036</eid>
+              <eid>fQOIdpTneDF_8vxoeBfe3p</eid>
               <pitch>66</pitch>
               <tpc>20</tpc>
               </Note>
@@ -1926,62 +1943,65 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>4BDczeQHIKM_+pqvs7nvEPE</eid>
         <voice>
           <Harmony>
-            <root>16</root>
-            <name>-7</name>
-            <eid>36910948941882</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>16</root>
+              </harmonyInfo>
+            <eid>gYqQxgW94GO_NngUm559XoN</eid>
             </Harmony>
           <Chord>
-            <eid>25593710116979</eid>
+            <eid>qwvnLpQxeWI_2zSocNAzqyG</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>29330331664424</eid>
+              <eid>2tDpIy6MA7M_SVy092y1hML</eid>
               <text>out</text>
               </Lyrics>
             <Note>
-              <eid>25589415149588</eid>
+              <eid>GcBBfU9um+K_Ll1gtkreaH</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>25628069855347</eid>
+            <eid>A5ucTnSyYUF_Y/seWu5Mzx</eid>
+            <dots>1</dots>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>29386166239272</eid>
+              <eid>bTjFIkl6iKD_XbmUIOHYqUE</eid>
               <text>it.</text>
               </Lyrics>
             <Note>
-              <eid>25623774887956</eid>
+              <eid>Zye0bt5WJ7H_cUUXZ8QTR0C</eid>
               <pitch>62</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
-          <Rest>
-            <eid>25662429593626</eid>
-            <durationType>quarter</durationType>
-            </Rest>
           </voice>
         </Measure>
       <Measure>
+        <eid>Q2x6o1nCYpM_8uLKRswRmFG</eid>
         <LayoutBreak>
-          <eid>31370441130065</eid>
+          <eid>y82TEgtzFhC_BxewDZC7JgM</eid>
           <subtype>line</subtype>
           </LayoutBreak>
         <voice>
           <Harmony>
-            <root>15</root>
-            <name>7</name>
-            <eid>37026913058874</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>8MfBQwgfSbK_0FybQb/NnTK</eid>
             </Harmony>
           <Rest>
-            <eid>1520418422810</eid>
+            <eid>kkf4LJewN3J_Zh391B/P7EO</eid>
             <durationType>half</durationType>
             </Rest>
           <Tuplet>
-            <eid>2319282339886</eid>
+            <eid>1TkU9DSUZRO_yqHbjrvsH4D</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -1991,82 +2011,83 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>2396591751283</eid>
+            <eid>ksY2vd/h1bC_JP0rJtVMV8L</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>29429115912232</eid>
+              <eid>x79K0kroXwP_GE++eNqqZWN</eid>
               <text>Oh,</text>
               </Lyrics>
             <Note>
-              <eid>2392296783892</eid>
+              <eid>ZLyIOKeoi/O_uXcOgyXL3zC</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>2430951489651</eid>
+            <eid>LVVdc5WFA9G_K9hcaeFpe8H</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>29480655519784</eid>
+              <eid>Wi6CppVxA/E_nvqbR6SAwqM</eid>
               <text>how</text>
               </Lyrics>
             <Note>
-              <eid>2426656522260</eid>
+              <eid>GFWapkOg5XH_HQ56wr/Xm4B</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31593779429392</eid>
+                <eid>Cj72FvbDqGG_d115hfB0MJC</eid>
                 </Accidental>
               <pitch>68</pitch>
               <tpc>22</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>2710124363891</eid>
+            <eid>tB28E7RlktG_oV9pWj+ZvoH</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>29523605192744</eid>
+              <eid>WXqoeuUznZ_bVsXrVgKtUG</eid>
               <text>I'd</text>
               </Lyrics>
             <Note>
-              <eid>2705829396500</eid>
+              <eid>3XPA9PQ3WC_wnpxZTDIMMP</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>DqZftzn5frB_Qo5DC1XDv7C</eid>
         <voice>
           <Harmony>
-            <root>14</root>
-            <name>6</name>
-            <eid>33694018437178</eid>
+            <harmonyInfo>
+              <name>6</name>
+              <root>14</root>
+              </harmonyInfo>
+            <eid>RMe8ey3/lQE_9J2ha8Vg6rG</eid>
             </Harmony>
-          <RehearsalMark>
-            <eid>37795712204855</eid>
-            <text>A3</text>
-            </RehearsalMark>
           <Chord>
-            <eid>2894807957619</eid>
+            <eid>yjjiYDBO5pI_0UGbToExCFN</eid>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>29575144800296</eid>
+              <eid>tMBBc8muChI_BXvUP6ZRQIG</eid>
               <text>cry,</text>
               </Lyrics>
             <Note>
-              <eid>2890512990228</eid>
+              <eid>Gz/GeAc/tML_q4KE7W/I3SE</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>15</root>
-            <name>7#5</name>
-            <eid>33844342292538</eid>
+            <harmonyInfo>
+              <name>7#5</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>BJcA1x0SMrI_ZijxOQiJSNB</eid>
             </Harmony>
           <Tuplet>
-            <eid>2942052597806</eid>
+            <eid>ciO56+JFGQH_mSf7W9mbnmD</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -2076,83 +2097,88 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>2985002270835</eid>
+            <eid>0mOIo/LvzsH_vEOcR8Zc1OO</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>29626684407848</eid>
+              <eid>DAh0L3AByAJ_Jj4rRviV0QC</eid>
               <text>Oh,</text>
               </Lyrics>
             <Note>
-              <eid>2980707303444</eid>
+              <eid>VSsSpK7mCfJ_3y4reREGGx</eid>
               <Accidental>
                 <role>1</role>
                 <subtype>accidentalNatural</subtype>
-                <eid>31598074396688</eid>
+                <eid>1LJN9TZ1c8_SVYpFRxSrqG</eid>
                 </Accidental>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3045131812979</eid>
+            <eid>geSeGc0WdbE_mS+cu+P1Q8K</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>29695403884584</eid>
+              <eid>E4E3Gr75RBD_vkCae0wfUcL</eid>
               <text>how</text>
               </Lyrics>
             <Note>
-              <eid>3040836845588</eid>
+              <eid>XhJVU+0RDQE_sP+uvZ8VI+H</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31602369363984</eid>
+                <eid>QMOgS8t5HOP_/1rb1AcgW4J</eid>
                 </Accidental>
               <pitch>68</pitch>
               <tpc>22</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3096671420531</eid>
+            <eid>6zwIvFgD8WI_IxGYFRp7CVB</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>29738353557544</eid>
+              <eid>lkyUSKrTpTP_osPb/jMX8lI</eid>
               <text>I'd</text>
               </Lyrics>
             <Note>
-              <eid>3092376453140</eid>
+              <eid>bgS+E3LmkzO_X2ioYAvthEF</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>41aNGRZjZxJ_WjRWMUdRUUF</eid>
         <voice>
           <Harmony>
-            <root>15</root>
-            <name>-7</name>
-            <eid>34183644708922</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>syizXFu36cP_dY3B6nLgU0E</eid>
             </Harmony>
           <Chord>
-            <eid>3152505995379</eid>
+            <eid>rdbRNLFMo7H_Ww8Aht2lABN</eid>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>29789893165096</eid>
+              <eid>NoVSUy+bjlH_DDtpJogixAF</eid>
               <text>cry,</text>
               </Lyrics>
             <Note>
-              <eid>3148211027988</eid>
+              <eid>vZ/cqUJ7GLB_oYI20+bMxW</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>14</root>
-            <name>7</name>
-            <eid>34265249087546</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>14</root>
+              </harmonyInfo>
+            <eid>hH7T+yku87G_iUNAsmiA7EH</eid>
             </Harmony>
           <Tuplet>
-            <eid>3234110373934</eid>
+            <eid>H5aqI3EYLDH_HRIpefZ/SxE</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -2162,127 +2188,134 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>3277060046963</eid>
+            <eid>lihZ95eSdHH_vN7vYlmZB3I</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>29841432772648</eid>
+              <eid>DDfsTzsnHSL_obScuBoGZLN</eid>
               <text>If</text>
               </Lyrics>
             <Note>
-              <eid>3272765079572</eid>
+              <eid>UylInBtFRB_yPdKi4sep1L</eid>
               <Accidental>
                 <role>1</role>
                 <subtype>accidentalNatural</subtype>
-                <eid>31610959298576</eid>
+                <eid>Y1LO0nc6NyE_Q8aVRaZKK8D</eid>
                 </Accidental>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3547642986611</eid>
+            <eid>UfUeKM0gdWO_+YVhinbgF/H</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>29884382445608</eid>
+              <eid>mMDEZf5k9qJ_pU+YAtGfncE</eid>
               <text>you</text>
               </Lyrics>
             <Note>
-              <eid>3543348019220</eid>
+              <eid>JTzyefaTd6M_EyIl9ncOesF</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31615254265872</eid>
+                <eid>kfKd8m9NXaL_Hw4wv4desPC</eid>
                 </Accidental>
               <pitch>68</pitch>
               <tpc>22</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3599182594163</eid>
+            <eid>+N/Geb9l+PC_0RtNhX70K1J</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>29927332118568</eid>
+              <eid>Z2o6bRRkALG_aGbO4cDYaZC</eid>
               <text>got</text>
               </Lyrics>
             <Note>
-              <eid>3594887626772</eid>
+              <eid>TUjjCwZjz5B_Po0CjIWomcC</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>X80MWt0V/pJ_DtsH7xOj10P</eid>
         <voice>
           <Harmony>
-            <root>13</root>
-            <name>^</name>
-            <eid>34381213204538</eid>
+            <harmonyInfo>
+              <name>^</name>
+              <root>13</root>
+              </harmonyInfo>
+            <eid>b8D+BlfxZJJ_ij6dVQ/VN3O</eid>
             </Harmony>
           <Chord>
-            <eid>3655017169011</eid>
+            <eid>uqAusIYlQxO_vYvHQy3HacN</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>29970281791528</eid>
+              <eid>s+syINB5IPD_wxbqUfpJ3UH</eid>
               <text>tired</text>
               </Lyrics>
             <Note>
-              <eid>3650722201620</eid>
+              <eid>7gUINNuAuQG_hdnv8vAr3+J</eid>
               <pitch>72</pitch>
               <tpc>14</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3693671874675</eid>
+            <eid>Cl0Afc/bWgF_L92vFI4iE6H</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>30030411333672</eid>
+              <eid>NaA8++WAYYF_2pvP9NP86qJ</eid>
               <text>and</text>
               </Lyrics>
             <Note>
-              <eid>3689376907284</eid>
+              <eid>xIeE+rWEUOJ_5p0azEjHmSJ</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>18</root>
-            <name>-7</name>
-            <eid>34475702485050</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>18</root>
+              </harmonyInfo>
+            <eid>3bIFVmyjA2O_JyYZxLwD26L</eid>
             </Harmony>
           <Chord>
-            <eid>3740916514931</eid>
+            <eid>XnCqueIX3L_+7DH8POUcsM</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>30073361006632</eid>
+              <eid>yoFMdHy4uYP_+o7Qs8Y8YmG</eid>
               <text>said</text>
               </Lyrics>
             <Note>
-              <eid>3736621547540</eid>
+              <eid>MtBi+I2iFQP_kAhpc9MVC3O</eid>
               <Accidental>
                 <role>1</role>
                 <subtype>accidentalNatural</subtype>
-                <eid>31619549233168</eid>
+                <eid>64ullKehy1G_vnwV60TuVYO</eid>
                 </Accidental>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>17</root>
-            <name>7</name>
-            <eid>34531537059898</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>17</root>
+              </harmonyInfo>
+            <eid>YPKxGyWrTlL_7oVLdNuV60K</eid>
             </Harmony>
           <Chord>
-            <eid>4032974291059</eid>
+            <eid>CzN3B62xANJ_1gqSOH9NhhK</eid>
             <durationType>quarter</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>30124900614184</eid>
-              <text>"good</text>
+              <eid>I5l8edF/6UD_tLu2+vy6gxG</eid>
+              <text>&quot;good</text>
               </Lyrics>
             <Note>
-              <eid>4028679323668</eid>
+              <eid>vLN+oHkpsWM_/24LItHKkCN</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
@@ -2290,37 +2323,42 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>XXhGb2tH0+H_9Rk+gkv5vjM</eid>
         <LayoutBreak>
-          <eid>31391915966545</eid>
+          <eid>NMGwiAuqQkK_JOsnl9S5TSF</eid>
           <subtype>line</subtype>
           </LayoutBreak>
         <voice>
           <Harmony>
-            <root>16</root>
-            <name>-7</name>
-            <eid>34578781700154</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>16</root>
+              </harmonyInfo>
+            <eid>LkrPHOYSwvG_5ELPwXdvGwP</eid>
             </Harmony>
           <Chord>
-            <eid>4136053506163</eid>
+            <eid>AMIU/a4+UCJ_Ro3HsZibLLJ</eid>
             <durationType>half</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>30193620090920</eid>
-              <text>bye,"</text>
+              <eid>HkonHSG2abI_JqDP32MSRWL</eid>
+              <text>bye,&quot;</text>
               </Lyrics>
             <Note>
-              <eid>4131758538772</eid>
+              <eid>gbBsXxEaMVO_/7/Ebpw8QEP</eid>
               <pitch>62</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>13</root>
-            <name>-6</name>
-            <eid>34660386078778</eid>
+            <harmonyInfo>
+              <name>-6</name>
+              <root>13</root>
+              </harmonyInfo>
+            <eid>VZzI7kTmlmE_sza/TkR6ATL</eid>
             </Harmony>
           <Tuplet>
-            <eid>4183298146350</eid>
+            <eid>gZCAIOVOR5K_zoANzbA1t1K</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -2330,78 +2368,83 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>4243427688563</eid>
+            <eid>9o6nHL6i3UO_7EVKtnMGLjI</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>30305289240616</eid>
+              <eid>TziZ+8H/9wE_PPc3mb0ooSJ</eid>
               <text>More</text>
               </Lyrics>
             <Note>
-              <eid>4239132721172</eid>
+              <eid>DWFF4wIfD3G_W+URmhJuR0K</eid>
               <pitch>62</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4282082394227</eid>
+            <eid>ajpG13DBrHO_dzgaOsTR/jK</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>30365418782760</eid>
+              <eid>p+zBKZF9PNJ_oMDKGGCuk7H</eid>
               <text>than</text>
               </Lyrics>
             <Note>
-              <eid>4277787426836</eid>
+              <eid>K9jMhmfvvpF_+xo3M0ntWHK</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>4312147165200</eid>
+                <eid>dkYvAP2BlzD_GpQO//PrKuD</eid>
                 </Accidental>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4333622001779</eid>
+            <eid>LMjZXs7DIBO_pb900C4mGmK</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>30416958390312</eid>
+              <eid>DYHeZsTmB1I_Dn1pQdNm1YP</eid>
               <text>I'd</text>
               </Lyrics>
             <Note>
-              <eid>4329327034388</eid>
+              <eid>JYM85q9OERB_oekc96VmVaI</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>rpN/7iQ+qRN_wUV0HHOHDWI</eid>
         <voice>
           <Harmony>
-            <root>18</root>
-            <name>-7</name>
-            <eid>34802119999546</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>18</root>
+              </harmonyInfo>
+            <eid>Re0fXf2G6nB_v6qUVqYhKhG</eid>
             </Harmony>
           <Chord>
-            <eid>4389456576627</eid>
+            <eid>mp+kPivh0tJ_6rANyYgyEQI</eid>
             <durationType>half</durationType>
             <Lyrics>
-              <eid>30468497997864</eid>
+              <eid>4cy2fs/2wYJ_KpOUGVw3z9L</eid>
               <text>show</text>
               </Lyrics>
             <Note>
-              <eid>4385161609236</eid>
+              <eid>Fu1eFO/gu4K_j4S7YviC4QF</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>17</root>
-            <name>7</name>
-            <eid>34883724378170</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>17</root>
+              </harmonyInfo>
+            <eid>rH0dFL9fV0J_TBo0QiEcwyG</eid>
             </Harmony>
           <Tuplet>
-            <eid>4488240824366</eid>
+            <eid>FQQuGhcwCbP_/IIYZV3KQ6F</eid>
             <normalNotes>2</normalNotes>
             <actualNotes>3</actualNotes>
             <baseNote>quarter</baseNote>
@@ -2411,87 +2454,92 @@
               </Number>
             </Tuplet>
           <Chord>
-            <eid>4531190497395</eid>
+            <eid>MvWxqGLrvDH_tTf4tpFqPhL</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>30520037605416</eid>
+              <eid>9aLFmt5Xh6N_zi3ssIVHi8J</eid>
               <text>More</text>
               </Lyrics>
             <Note>
-              <eid>4526895530004</eid>
+              <eid>Yz+0AlE4ztI_yFcrW78tV/H</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4591320039539</eid>
+            <eid>d89xldN0mWH_tmlW7ph/AdK</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>30580167147560</eid>
+              <eid>1ny1Gg8wTBE_bUK8mlXnL3C</eid>
               <text>than</text>
               </Lyrics>
             <Note>
-              <eid>4587025072148</eid>
+              <eid>ie9HBgP2Ih_Q3qOZcwdkUL</eid>
               <Accidental>
                 <subtype>accidentalSharp</subtype>
-                <eid>31623844200464</eid>
+                <eid>iumCYMeXdKO_cs5Z/hIluDO</eid>
                 </Accidental>
               <pitch>68</pitch>
               <tpc>22</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>4642859647091</eid>
+            <eid>Rpntm79F2tI_ftBjpYd4XVM</eid>
             <durationType>quarter</durationType>
             <Lyrics>
-              <eid>30631706755112</eid>
+              <eid>wdTn2u34jHF_dHZis7pR2P</eid>
               <text>you'd</text>
               </Lyrics>
             <Note>
-              <eid>4638564679700</eid>
+              <eid>molwxEjinkJ_ic79gTGDF2L</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
-          <endTuplet />
+          <endTuplet/>
           </voice>
         </Measure>
       <Measure>
+        <eid>yBQ/hS2WGXE_WJ2Ug4Zr3BM</eid>
         <voice>
           <Harmony>
-            <root>16</root>
-            <name>-7</name>
-            <eid>35016868364346</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>16</root>
+              </harmonyInfo>
+            <eid>53zztwlTCED_OhIlZHzzSzJ</eid>
             </Harmony>
           <Chord>
-            <eid>10582799417459</eid>
+            <eid>gyh0R91YnZM_CEmGIxAXrt</eid>
             <durationType>half</durationType>
             <Lyrics>
               <syllabic>begin</syllabic>
-              <eid>30691836297256</eid>
+              <eid>gxGRScSIjVH_ih5aIi6Ff7K</eid>
               <text>ev</text>
               </Lyrics>
             <Note>
-              <eid>10578504450068</eid>
+              <eid>QhIiwiH/evI_H0IJjUg5OTB</eid>
               <pitch>74</pitch>
               <tpc>16</tpc>
               </Note>
             </Chord>
           <Harmony>
-            <root>15</root>
-            <name>7</name>
-            <eid>35098472742970</eid>
+            <harmonyInfo>
+              <name>7</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>Oaa1dI72JlH_QSZvZ7SWvNC</eid>
             </Harmony>
           <Chord>
-            <eid>27062588932211</eid>
+            <eid>emGSpRG90BC_qeOOevL5VtE</eid>
             <durationType>half</durationType>
             <Lyrics>
               <syllabic>end</syllabic>
-              <eid>30726196035624</eid>
+              <eid>p+6Zs5tWz7_r4lGSFWi5nE</eid>
               <text>er</text>
               </Lyrics>
             <Note>
-              <eid>27058293964820</eid>
+              <eid>ZBNhKtkds7L_CI4gRk1HGTE</eid>
               <pitch>76</pitch>
               <tpc>18</tpc>
               </Note>
@@ -2499,33 +2547,24 @@
           </voice>
         </Measure>
       <Measure>
+        <eid>JqVBqF677WP_uHSnarw7GwD</eid>
         <voice>
           <Harmony>
-            <root>14</root>
-            <name>6</name>
-            <eid>35171487187002</eid>
+            <harmonyInfo>
+              <name>6</name>
+              <root>14</root>
+              </harmonyInfo>
+            <eid>fgqViwMw24B_ewYR+kR56aD</eid>
             </Harmony>
           <Chord>
-            <eid>27105538605171</eid>
+            <eid>Dxf72u5AW2D_G89pH8N90XN</eid>
             <durationType>whole</durationType>
             <Lyrics>
-              <ticks>1920</ticks>
-              <ticks_f>4/4</ticks_f>
-              <eid>30769145708584</eid>
+              <eid>ncFcFKu99TM_1debkwBEdPB</eid>
               <text>know.</text>
               </Lyrics>
             <Note>
-              <eid>27101243637780</eid>
-              <Spanner type="Tie">
-                <Tie>
-                  <eid>27406186315807</eid>
-                  </Tie>
-                <next>
-                  <location>
-                    <measures>1</measures>
-                    </location>
-                  </next>
-                </Spanner>
+              <eid>kbPEDJzTfUN_9BMRRnuSq2H</eid>
               <pitch>72</pitch>
               <tpc>14</tpc>
               </Note>
@@ -2534,50 +2573,48 @@
             <fractions>-1/2</fractions>
             </location>
           <Harmony>
-            <leftParen />
-            <root>17</root>
-            <name>-7</name>
-            <eid>37276021162042</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>17</root>
+              </harmonyInfo>
+            <eid>TY65IcitxzH_GnYeekFnOmB</eid>
+            <parentheses>left</parentheses>
+            <Parenthesis>
+              <eid>AV3GsJxCewC_eZzGwSkrKfJ</eid>
+              </Parenthesis>
             </Harmony>
           </voice>
         </Measure>
       <Measure>
+        <eid>t+LAeA4WLHF_06cFH3h9cjD</eid>
         <voice>
           <Harmony>
-            <root>16</root>
-            <name>-7</name>
-            <eid>37357625540666</eid>
+            <harmonyInfo>
+              <name>-7</name>
+              <root>16</root>
+              </harmonyInfo>
+            <eid>v/hUyqyps1F_FsnthkvnQBM</eid>
             </Harmony>
-          <Chord>
-            <eid>27251567493235</eid>
-            <durationType>quarter</durationType>
-            <Note>
-              <eid>27247272525844</eid>
-              <Spanner type="Tie">
-                <prev>
-                  <location>
-                    <measures>-1</measures>
-                    </location>
-                  </prev>
-                </Spanner>
-              <pitch>72</pitch>
-              <tpc>14</tpc>
-              </Note>
-            </Chord>
           <Rest>
-            <eid>27230092656666</eid>
-            <durationType>quarter</durationType>
+            <eid>3euEAGnC/CJ_jPz10L/BvoB</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
             </Rest>
+          <location>
+            <fractions>-1/2</fractions>
+            </location>
           <Harmony>
-            <root>15</root>
-            <name>7</name>
-            <eid>37434934951994</eid>
-            <rightParen />
+            <harmonyInfo>
+              <name>7</name>
+              <root>15</root>
+              </harmonyInfo>
+            <eid>3e9YkpA4c6P_K3baU+62G0N</eid>
+            <parentheses>right</parentheses>
+            <Parenthesis>
+              <horizontalDirection>right</horizontalDirection>
+              <eid>fm9ZnMqzgqP_ytmgvyUq7k</eid>
+              </Parenthesis>
             </Harmony>
-          <Rest>
-            <eid>27238682591258</eid>
-            <durationType>half</durationType>
-            </Rest>
           </voice>
         </Measure>
       </Staff>
